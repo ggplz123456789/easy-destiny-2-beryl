@@ -194,7 +194,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Destiny 2 · Updated 2026-12-04 · Shared under the MIT License*
+*Destiny 2 · Updated 2026-12-05 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-04*
+*Last updated: 2026-12-05*
